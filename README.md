@@ -1,22 +1,22 @@
-# Dear Karl for Claude: forward emails to Claude
+# DearKarl for Claude: forward emails to Claude
 
 **Can you forward an email to Claude?** Not directly: as of November 2026,
-Claude has no email address of its own. Dear Karl gives you one. Sign in at
+Claude has no email address of its own. DearKarl gives you one. Sign in at
 [dearkarl.com](https://dearkarl.com/forward-to-claude) with Google and you get
 a secret address. Each email you forward to it is saved as a plain markdown file
 in a `dearkarl` folder in your own Google Drive. This plugin lets Claude list and
 read those files, so you can say *"summarise what I sent Karl this morning"*
 instead of copying and pasting.
 
-Dear Karl never asks for access to your mailbox. It only sees what you forward,
+DearKarl never asks for access to your mailbox. It only sees what you forward,
 and Claude can only read it: nothing here can send email.
 
-Dear Karl is an independent project. It works with Claude; it is not made or
+DearKarl is an independent project. It works with Claude; it is not made or
 endorsed by Anthropic.
 
 ## What's inside
 
-- **Dear Karl connector**: the remote MCP server at `https://dearkarl.com/mcp`,
+- **DearKarl connector**: the remote MCP server at `https://dearkarl.com/mcp`,
   with two read-only tools:
   - `list_files`: names, sizes and dates of your saved files (no contents)
   - `read_file`: the text of one file (up to 256 KB)
@@ -38,7 +38,7 @@ Nothing in this plugin can send email, or create, change or delete files.
 
    Then connect it: run `/mcp`, pick **dearkarl**, and sign in. Sign-in uses
    OAuth; you never paste a token.
-3. Forward an email to your address and ask Claude: *"What's new in Dear Karl?"*
+3. Forward an email to your address and ask Claude: *"What's new in DearKarl?"*
 
 ## In the Claude apps (claude.ai, Desktop, mobile)
 
@@ -48,22 +48,22 @@ paste `https://dearkarl.com/mcp`, and sign in with Google.
 
 ## Who can send to my address?
 
-Only you. Dear Karl saves a message only when it comes from the Google address
+Only you. DearKarl saves a message only when it comes from the Google address
 you signed in with and the sending server proves it (DMARC or SPF). Anything
 else is turned away, not saved. That keeps strangers from putting text in front
 of your AI.
 
 ## Example prompts
 
-- "What did I send to Dear Karl today?"
-- "Read the newest file in Dear Karl and list the action items."
+- "What did I send to DearKarl today?"
+- "Read the newest file in DearKarl and list the action items."
 - "Find the invoice I forwarded to Karl last week and tell me the total."
 
 ## Privacy
 
 The connector reads only the files in the `dearkarl` folder of the Google Drive
 account you signed in with, and only when Claude calls a tool. The plugin itself
-stores nothing and sends data nowhere except `dearkarl.com`. Dear Karl is not
+stores nothing and sends data nowhere except `dearkarl.com`. DearKarl is not
 intended for people under 18. Full policy: <https://dearkarl.com/privacy>.
 Terms: <https://dearkarl.com/terms>.
 
@@ -71,11 +71,11 @@ Terms: <https://dearkarl.com/terms>.
 
 - [Forward emails to Claude](https://dearkarl.com/forward-to-claude): the hosted version, step by step
 - [Can you forward emails to Claude?](https://dearkarl.com/blog/forward-emails-to-claude): every option, compared
-- [Self-host Dear Karl](https://github.com/jaal/dearkarl-app/tree/master/self-hosted): open source (MIT), on your own Cloudflare domain
+- [Self-host DearKarl](https://github.com/jaal/dearkarl-app/tree/master/self-hosted): open source (MIT), on your own Cloudflare domain
 
 ## Support
 
-Email [hi@dearkarl.com](mailto:hi@dearkarl.com). Dear Karl is run by Technologie 21
+Email [hi@dearkarl.com](mailto:hi@dearkarl.com). DearKarl is run by Technologie 21
 Aleksander Jaworski, Wrocław, Poland.
 
 ## Credits
